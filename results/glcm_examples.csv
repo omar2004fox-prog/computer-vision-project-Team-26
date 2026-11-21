@@ -1,0 +1,5 @@
+breed,contrast,homogeneity,energy,correlation,entropy
+Abyssinian,0.67,0.807,0.243,0.969,4.916
+Bombay,1.912,0.695,0.198,0.953,5.614
+Siamese,1.6,0.771,0.245,0.958,5.175
+samoyed,2.5,0.655,0.144,0.937,6.205

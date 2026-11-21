@@ -1,0 +1,44 @@
+{
+  "method": "handcrafted",
+  "preprocessing": {
+    "size": 64,
+    "filter": null,
+    "contrast": null,
+    "normalize": false
+  },
+  "n_features": 748,
+  "family_columns": {
+    "colour": {
+      "start": 0,
+      "stop": 90,
+      "n": 90
+    },
+    "lbp": {
+      "start": 90,
+      "stop": 260,
+      "n": 170
+    },
+    "glcm": {
+      "start": 260,
+      "stop": 280,
+      "n": 20
+    },
+    "hog": {
+      "start": 280,
+      "stop": 604,
+      "n": 324
+    },
+    "phog": {
+      "start": 604,
+      "stop": 748,
+      "n": 144
+    }
+  },
+  "ms_per_image_single_process": 13.19,
+  "bytes_per_image": 2992,
+  "hardware": {
+    "cpu": "x86_64",
+    "n_cpus": 2,
+    "python": "3.13.18"
+  }
+}

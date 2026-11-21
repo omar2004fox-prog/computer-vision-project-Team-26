@@ -1,0 +1,7 @@
+{
+  "ms_per_image": 710.2,
+  "device": "Colab CPU",
+  "threads": 1,
+  "batch_size": 16,
+  "n_images_timed": 64
+}

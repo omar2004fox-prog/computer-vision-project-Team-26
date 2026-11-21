@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "val_fraction": 0.2,
+  "sizes": {
+    "train": 2944,
+    "val": 736,
+    "test": 3669,
+    "total": 7349
+  }
+}

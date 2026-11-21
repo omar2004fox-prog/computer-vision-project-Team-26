@@ -1,0 +1,7 @@
+item,stage,time_ms_per_image,hardware,n_features,bytes_per_image,train_matrix_MB,notes
+handcrafted,extraction,13.19,"Colab CPU (2 vCPU), single process",748,2992,8.4,"preprocessing {'size': 64, 'filter': None, 'contrast': None, 'normalize': False}"
+backbone ViT-B/16,extraction,10.79,"Tesla T4 GPU, batch 64",768,3072,8.62,"85.8 M parameters, peak GPU memory 853 MB"
+bovw (SIFT),extraction,28.45,"Colab CPU (2 vCPU), single process",100,400,1.12,SIFT 27.9 ms + encoding 0.55 ms; k-means fit once: 78.8 s
+mRMR k=20,"selection (once, on TRAIN)",,"Colab CPU (2 vCPU), single process",20,80,0.22,selection time 25.3 s; K-NN prediction 0.034 ms/image
+mRMR k=50,"selection (once, on TRAIN)",,"Colab CPU (2 vCPU), single process",50,200,0.56,selection time 43.2 s; K-NN prediction 0.070 ms/image
+mRMR k=100,"selection (once, on TRAIN)",,"Colab CPU (2 vCPU), single process",100,400,1.12,selection time 74.6 s; K-NN prediction 0.071 ms/image

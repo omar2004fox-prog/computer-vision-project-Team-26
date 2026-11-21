@@ -1,0 +1,14 @@
+{
+  "handcrafted": {
+    "start": 0,
+    "stop": 748
+  },
+  "backbone": {
+    "start": 748,
+    "stop": 1516
+  },
+  "bovw": {
+    "start": 1516,
+    "stop": 1616
+  }
+}

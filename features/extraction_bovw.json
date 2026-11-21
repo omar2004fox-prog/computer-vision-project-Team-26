@@ -1,0 +1,22 @@
+{
+  "method": "bovw",
+  "detector": "OpenCV SIFT (default parameters)",
+  "vocab_size": 100,
+  "vocab_sizes_tried": [
+    100,
+    200,
+    500
+  ],
+  "vocab_sample_descriptors": 539085,
+  "n_features": 100,
+  "ms_per_image_sift_single_process": 27.9,
+  "ms_per_image_encode": 0.55,
+  "kmeans_fit_s": 78.8,
+  "mean_keypoints_per_image": 312.3420516304348,
+  "bytes_per_image": 400,
+  "hardware": {
+    "cpu": "x86_64",
+    "n_cpus": 2,
+    "opencv": "5.0.0"
+  }
+}
